@@ -3,7 +3,7 @@
 This is my logic specification and validation work for the simulated digital controller task.
 
 ## Files Included
-* `practice-data.csv`, `data-dictionary.csv`, `validation-template.csv` — Original files (kept untouched).
+* `practice-data.csv`, `data-dictionary.csv`, `validation-template.csv` — Original files.
 * `Truth_table.ods`,`Validation_file.ods`  — My working file with the truth table, assumptions, and validation results.
 * Screenshots — Evidence showing the truth table and validation checks.
 
